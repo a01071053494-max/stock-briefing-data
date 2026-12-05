@@ -1,6 +1,6 @@
 {
-  "generatedAtUtc": "2026-12-04T11:01:55.425612+00:00",
-  "generatedAtKst": "2026-12-04T20:01:55.425618+09:00",
+  "generatedAtUtc": "2026-12-05T03:38:05.388710+00:00",
+  "generatedAtKst": "2026-12-05T12:38:05.388715+09:00",
   "source": "yfinance",
   "stocks": [
     {
@@ -15,7 +15,7 @@
       "ma20DataPoints": 20,
       "ma20GapPct": 6.34,
       "trendVsMa20": "above",
-      "volume": 5903620
+      "volume": 5719607
     },
     {
       "name": "삼성전자",
@@ -29,7 +29,7 @@
       "ma20DataPoints": 20,
       "ma20GapPct": -1.38,
       "trendVsMa20": "below",
-      "volume": 27516323
+      "volume": 26210588
     },
     {
       "name": "삼성SDI",
@@ -43,7 +43,7 @@
       "ma20DataPoints": 20,
       "ma20GapPct": 0.82,
       "trendVsMa20": "above",
-      "volume": 621194
+      "volume": 598313
     },
     {
       "name": "TIGER 코리아AI전력기기TOP3플러스",
@@ -57,7 +57,7 @@
       "ma20DataPoints": 20,
       "ma20GapPct": 19.65,
       "trendVsMa20": "above",
-      "volume": 3446641
+      "volume": 3435726
     },
     {
       "name": "현대로템",
@@ -71,7 +71,7 @@
       "ma20DataPoints": 20,
       "ma20GapPct": 3.56,
       "trendVsMa20": "above",
-      "volume": 439271
+      "volume": 401673
     },
     {
       "name": "TIGER 미국S&P500선물(H)",
@@ -99,7 +99,7 @@
       "ma20DataPoints": 20,
       "ma20GapPct": 0.83,
       "trendVsMa20": "above",
-      "volume": 562233
+      "volume": 562474
     },
     {
       "name": "레인보우로보틱스",
@@ -113,7 +113,7 @@
       "ma20DataPoints": 20,
       "ma20GapPct": 16.5,
       "trendVsMa20": "above",
-      "volume": 487851
+      "volume": 485671
     },
     {
       "name": "알지노믹스",
@@ -127,7 +127,7 @@
       "ma20DataPoints": 20,
       "ma20GapPct": 25.91,
       "trendVsMa20": "above",
-      "volume": 575254
+      "volume": 579493
     },
     {
       "name": "코아시아",
@@ -141,7 +141,7 @@
       "ma20DataPoints": 20,
       "ma20GapPct": -4.16,
       "trendVsMa20": "below",
-      "volume": 68787
+      "volume": 67885
     },
     {
       "name": "LG전자",
@@ -155,7 +155,7 @@
       "ma20DataPoints": 20,
       "ma20GapPct": 8.45,
       "trendVsMa20": "above",
-      "volume": 977215
+      "volume": 940713
     },
     {
       "name": "에이엘티",
@@ -169,7 +169,7 @@
       "ma20DataPoints": 20,
       "ma20GapPct": 4.75,
       "trendVsMa20": "above",
-      "volume": 139567
+      "volume": 140384
     },
     {
       "name": "KODEX 200",
@@ -183,7 +183,7 @@
       "ma20DataPoints": 20,
       "ma20GapPct": 2.91,
       "trendVsMa20": "above",
-      "volume": 31107546
+      "volume": 31427819
     },
     {
       "name": "TIGER 미국나스닥100",
@@ -211,7 +211,7 @@
       "ma20DataPoints": 20,
       "ma20GapPct": -0.13,
       "trendVsMa20": "below",
-      "volume": 7692
+      "volume": 7691
     },
     {
       "name": "TIGER 미국S&P500",
@@ -245,85 +245,85 @@
       "name": "코카콜라",
       "code": "KO",
       "yf": "KO",
-      "asOfDate": "2026-12-03",
-      "close": 94.85,
-      "prevClose": 94.58,
-      "changePct": 0.29,
+      "asOfDate": "2026-12-04",
+      "close": 95.72,
+      "prevClose": 94.85,
+      "changePct": 0.92,
       "ma20": 96.79,
       "ma20DataPoints": 20,
-      "ma20GapPct": -2.0,
+      "ma20GapPct": -1.11,
       "trendVsMa20": "below",
-      "volume": 14525700
+      "volume": 21291300
     },
     {
       "name": "애플",
       "code": "AAPL",
       "yf": "AAPL",
-      "asOfDate": "2026-12-03",
-      "close": 346.85,
-      "prevClose": 350.95,
-      "changePct": -1.17,
-      "ma20": 351.08,
+      "asOfDate": "2026-12-04",
+      "close": 345.87,
+      "prevClose": 346.85,
+      "changePct": -0.28,
+      "ma20": 351.17,
       "ma20DataPoints": 20,
-      "ma20GapPct": -1.2,
+      "ma20GapPct": -1.51,
       "trendVsMa20": "below",
-      "volume": 33510000
+      "volume": 34364000
     },
     {
       "name": "리비안 오토모티브",
       "code": "RIVN",
       "yf": "RIVN",
-      "asOfDate": "2026-12-03",
-      "close": 12.21,
-      "prevClose": 12.28,
-      "changePct": -0.57,
-      "ma20": 12.31,
+      "asOfDate": "2026-12-04",
+      "close": 12.31,
+      "prevClose": 12.21,
+      "changePct": 0.82,
+      "ma20": 12.26,
       "ma20DataPoints": 20,
-      "ma20GapPct": -0.81,
-      "trendVsMa20": "below",
-      "volume": 23215600
+      "ma20GapPct": 0.41,
+      "trendVsMa20": "above",
+      "volume": 31191200
     },
     {
       "name": "SCHWAB US DIVIDEND EQUITY",
       "code": "SCHD",
       "yf": "SCHD",
-      "asOfDate": "2026-12-03",
-      "close": 35.59,
-      "prevClose": 35.6,
-      "changePct": -0.03,
-      "ma20": 35.32,
+      "asOfDate": "2026-12-04",
+      "close": 35.71,
+      "prevClose": 35.59,
+      "changePct": 0.34,
+      "ma20": 35.33,
       "ma20DataPoints": 20,
-      "ma20GapPct": 0.76,
+      "ma20GapPct": 1.08,
       "trendVsMa20": "above",
-      "volume": 24432900
+      "volume": 23232600
     },
     {
       "name": "버크셔 해서웨이 B",
       "code": "BRK.B",
       "yf": "BRK-B",
-      "asOfDate": "2026-12-03",
-      "close": 574.46,
-      "prevClose": 575.96,
-      "changePct": -0.26,
-      "ma20": 578.85,
+      "asOfDate": "2026-12-04",
+      "close": 581.95,
+      "prevClose": 574.46,
+      "changePct": 1.3,
+      "ma20": 579.33,
       "ma20DataPoints": 20,
-      "ma20GapPct": -0.76,
-      "trendVsMa20": "below",
-      "volume": 3562900
+      "ma20GapPct": 0.45,
+      "trendVsMa20": "above",
+      "volume": 3972300
     },
     {
       "name": "VOLATILITY SHARES BITCOIN STRATEGY 2X",
       "code": "BITX",
       "yf": "BITX",
-      "asOfDate": "2026-12-03",
-      "close": 7.2,
-      "prevClose": 9.45,
-      "changePct": -23.81,
-      "ma20": 11.51,
+      "asOfDate": "2026-12-04",
+      "close": 6.16,
+      "prevClose": 7.2,
+      "changePct": -14.44,
+      "ma20": 11.03,
       "ma20DataPoints": 20,
-      "ma20GapPct": -37.45,
+      "ma20GapPct": -44.15,
       "trendVsMa20": "below",
-      "volume": 60403600
+      "volume": 39498000
     }
   ]
 }
